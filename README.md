@@ -7,6 +7,7 @@
 -  To demonstrate Databricks skills.
 -  To demonstrate Google BigQuery skils.
 -  To demonstrate knowledge of Business Analytics terminology.
+-  To show Class notes (hand written)
   
 ## Objectives
 - Complete exercise 1: SELECT and Filtering Statements
@@ -18,8 +19,10 @@
 - Practical 1-2 3: Databricks (SQL)
 - Practical 3: Databricks Google BigQuery (SQL)
 - PDF file of Business Analytics terminology
+- To show Class notes (hand written)
 
 ## Content
 - Each exercise has 2 files: a pdf for Questions, and a pdf for Answers.
 - Practicals consists of .sql code files and PDF code file
+- To show Class notes (hand written)
   
