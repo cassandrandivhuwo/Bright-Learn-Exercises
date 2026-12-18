@@ -1,5 +1,5 @@
 # Bright-Learn-Exercises
-- This repository contains a collection of exercisesz, class notes and practicals completed as part of Bright Learn Data Science Course.
+- This repository contains a collection of exercises (including Business Analytics Terminology), class notes and practicals completed as part of Bright Learn Data Science Course.
 
 ## Aim
 - To demonstrate SQL fundamental skills.
